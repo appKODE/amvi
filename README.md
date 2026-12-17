@@ -78,10 +78,7 @@ no-arg constructor.
 
 ## Releasing
 
-The change list is in [CHANGELOG.md](CHANGELOG.md). The general release procedure for KODE libraries is in the shared
-guide: [releasing.md](https://git.appkode.ru/mobile-android/infra/android-infra/-/blob/main/docs/releasing.md).
-
-amvi specifics:
+The change list is in [CHANGELOG.md](CHANGELOG.md).
 
 1. Bump `versionName` in `gradle.properties` and add a `## X.Y.Z - YYYY-MM-DD` section to `CHANGELOG.md`.
 2. Merge to `master`, then push the tag `vX.Y.Z`.
